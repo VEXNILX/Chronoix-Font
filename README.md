@@ -2,6 +2,8 @@
 Chronoix Font is a opensource .ttf font created by VEXNILX. Under the SIL Open Font License
 You can use Chronoix as a template/start point, but you must credit VEXNILX and not claim it as yours. Read the license and policy shown below.
 
+Check proof.png to see the design
+
 If the .ttf is not shown, we might have not uploaded it yet. Please wait.
 
 # VEXNILX Font Access & Derivative Work Policy
